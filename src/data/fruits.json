@@ -1,0 +1,22 @@
+{
+    "fruits": [
+        {
+            "type": "apples",
+            "varieties": [
+                "Macoun",
+                "Empire",
+                "Honey Crisp",
+                "Albemarle Pippin"
+            ]
+        },
+        {
+            "type": "oranges",
+            "varieties": [
+                "Naval Orange",
+                "Tangelo",
+                "Clementine",
+                "Valencia Orange"
+            ]
+        }
+    ]
+}

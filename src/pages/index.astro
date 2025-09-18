@@ -1,0 +1,36 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { apples } from "../data/apples.json";
+import { fruits } from "../data/fruits.json";
+---
+
+<Layout>
+	<h1>Data with Astro</h1>
+	<h2>Apples Data Only</h2>
+	{
+		apples.map((fruitType) => {
+			return <p>{fruitType.toUpperCase()}</p>;
+		})
+	}
+
+	<hr />
+	<h2>Fruits Data</h2>
+	{
+		fruits.map((fruit) => {
+			return <p>{fruit.type}</p>;
+		})
+	}
+	<hr />
+	<h2>Fruits Data with Links</h2>
+	<ul>
+		{
+			fruits.map((fruit) => {
+				return (
+					<li>
+						<a href={`/fruits/${fruit.type}`}>{fruit.type}</a>
+					</li>
+				);
+			})
+		}
+	</ul>
+</Layout>
